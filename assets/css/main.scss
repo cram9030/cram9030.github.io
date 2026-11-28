@@ -585,8 +585,8 @@ h1.project-title + .post-subtitle + .post-tags {
     }
 }
 
-// Indent first line of paragraphs in markdown content, but not in tables or description blocks
-.site-content p:not(table p):not(.project-description p):not(.tool-description p):not(.post-excerpt p) {
+// Indent first line of paragraphs in markdown content, but not in tables, description blocks or Mermaid diagram labels
+.site-content p:not(table p):not(.project-description p):not(.tool-description p):not(.post-excerpt p):not(.mermaid p) {
     text-indent: 2em;
 }
 
